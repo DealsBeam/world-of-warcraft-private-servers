@@ -111,6 +111,17 @@ module.exports = [
         "popTier": "unknown"
     },
     {
+        "name": "Deus",
+        "status": "dev",
+        "details": "Classless WotLK 3.3.5a (12340) realm on AzerothCore. First-party site and How to play page read November 30 2026 say the open beta gates open December 4 2026 at 16:00 UTC with Classic content and PvP rules. No classes: characters buy abilities and talents from all nine classes with Essence, choose four racials from every race, and get Cataclysm glyph slots from level 1. Other listed systems include three primary professions with Woodcutting and Construction, player housing, high-risk Wilderness PvP with dropped gear, no soulbound items, random enchants, Mists of Pandaria PvP systems, Prestige resets and cosmetic collections. Client needs a clean 3.3.5a install plus a small patcher and about 6 GB of first-run patches, with no realmlist edit. Dated note, November 30 2026: status dev because the beta had not opened at read time. No concurrent player counter is published, so population is unknown; the homepage uptime line is not a player count. Site recorded, not linked.",
+        "tag": "Classless",
+        "group": "",
+        "url": "https://deuswow.com/",
+        "release": "December 4, 2026",
+        "updated": "2026-11-30",
+        "popTier": "unknown"
+    },
+    {
         "name": "Bronzebeard",
         "status": "dead",
         "details": "Warcraft Reborn — OG 9 classes + Mystic Enchantments — shut down Sep 4, 2026 as part of Ascension network (Blizzard C&D)",
@@ -1366,12 +1377,12 @@ module.exports = [
     {
         "name": "Project Ebonhold",
         "status": "playable",
-        "details": "Rogue-lite WotLK 3.3.5a (Vampire Survivors style): level-1 runs, pick-1-of-3 Echoes per level, account-wide Skill Tree fueled by Soul Ashes, 35k+ extra world creatures, progressive tiers (Ulduar era), Hardcore tiers, affix gear",
+        "details": "Rogue-lite WotLK 3.3.5a (Vampire Survivors style): level-1 runs, pick-1-of-3 Echoes per level, account-wide Skill Tree fueled by Soul Ashes, 35k+ extra world creatures, Hardcore tiers, affix gear. Dated correction, November 30 2026: the project's own news API item 25, published November 27, sets the fresh realm for December 14 2026 at 08:00 CET (07:00 UTC), not the January 2027 realm plan we listed as a third-party Private Server Hub lead in our November 25 crawl, which we never treated as a tracker fact. The current realm becomes the Legacy Realm and stays on the latest content patch. The fresh realm starts at the first content patch with Molten Core, Karazhan, Gruul's Lair, Magtheridon's Lair, Naxxramas, Eye of Eternity and Obsidian Sanctum, all upgraded to level-80 raids. Cross-realm shop items, transmogs and mount models carry over, but riding skills do not. A second fresh realm can be provisioned on launch if needed, then merged if population falls. The old 'progressive tiers (Ulduar era)' shorthand was removed from this summary because the first-party post describes the fresh realm's first content patch; the post does not announce an Ulduar cancellation. Population band is unknown because no public first-party concurrent count is published.",
         "tag": "WotLK",
         "group": "",
         "url": "https://project-ebonhold.com/",
-        "updated": "2026-09-14",
-        "popTier": "medium"
+        "updated": "2026-11-30",
+        "popTier": "unknown"
     },
     {
         "name": "CoRe Legacy",

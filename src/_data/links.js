@@ -124,6 +124,11 @@ module.exports = [
         "url": "https://github.com/Kelsidavis/WoWee"
     },
     {
+        "title": "WoWee Switch - 3.3.5a client port for homebrew Nintendo Switch",
+        "url": "https://github.com/joshshiman/wowee-switch",
+        "note": "Checked 30 Nov 2026. Separate repository that ports the WoWee 3.3.5a client natively to an Atmosphere equipped Switch with devkitA64, libnx and Mesa NVK. No emulation and no Blizzard game data in the repo. Plays offline on a built-in local realm or online to servers that do not issue Warden; the README includes a local AzerothCore setup. A hardware run is reported, with rough edges around pre-login settings, suspend and dock, heap use and a Lua out-of-memory crash. Ten stars and two forks at read, no releases and no LICENSE file; the README badge says MIT plus restriction while its Legal section says binary distribution carries GPL obligations because NVK is linked statically."
+    },
+    {
         "title": "WoW Emulation - preserves & tools for WoW clients (Rust)",
         "url": "https://github.com/wowemulation-dev"
     },
